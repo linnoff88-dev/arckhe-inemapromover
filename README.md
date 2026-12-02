@@ -2,7 +2,7 @@
 
 # arckhepromover
 
-Fábrica de reels de divulgação do **ARCKHÉ AI.club**, segmentados por público:
+Fábrica de reels de divulgação do **ARCKHÉ AI**, segmentados por público:
 **texto → avatar HeyGen → reel empilhado (capa de impacto) → canal YouTube do
 público correspondente.**
 
@@ -344,7 +344,7 @@ Regras duras).
 - **Posicionamento de marca**: sempre "uma das plataformas gratuitas de
   formação prática em IA mais completas do Brasil" — nunca "a única".
   Frase-mãe: *"Não importa sua idade ou profissão. Existe uma trilha de IA
-  para você no ARCKHÉ AI.club."*
+  para você no ARCKHÉ AI."*
 
 ## Roadmap
 
