@@ -41,7 +41,7 @@ dado do pipeline vive fora daqui.
 assunto
   │
   ▼
-1. TEXTOS (arckheclub-textos)        → textos/<assunto>/<publico>.md (3 versões cada)
+1. TEXTOS (ARCKHÉ AI-textos)        → textos/<assunto>/<publico>.md (3 versões cada)
   │
   ▼
 2. AVATAR (heygen-avatar-nei-III)   → vídeo de avatar no HeyGen (navegador)
@@ -50,7 +50,7 @@ assunto
 2.5 DOWNLOAD (heygen-download-nei)  → output/<assunto>/avatares/*.mp4
   │
   ▼
-3. REEL (arckheclub-reel)            → enfileirado no mkivideos, 9:16 empilhado
+3. REEL (ARCKHÉ AI-reel)            → enfileirado no mkivideos, 9:16 empilhado
   │
   ▼
 4. PUBLICAÇÃO (automática)          → canal YouTube do público (yt-pub-livesN)
@@ -118,7 +118,7 @@ skills (markdown) + um script Node standalone. O que precisa estar pronto
 Cada fase é pedida ao Claude Code em linguagem natural (ou pelo nome da
 skill); não são comandos de shell separados.
 
-### Fase 1 — Textos (`arckheclub-textos`)
+### Fase 1 — Textos (`ARCKHÉ AI-textos`)
 
 Um assunto vira **3 versões de roteiro falado** (~35-40s cada) por público —
 mesmo conteúdo, gancho/linguagem/exemplo diferentes. Sai em
@@ -126,7 +126,7 @@ mesmo conteúdo, gancho/linguagem/exemplo diferentes. Sai em
 vai falar), `SOBREPOSIÇÕES` (cards/legendas do reel) e `ESTRUTURA`.
 
 ```
-/arckheclub-textos "assunto da campanha"
+/ARCKHÉ AI-textos "assunto da campanha"
 ```
 
 Se não disser os públicos, o default é `pessoa-comum`; "todos" gera para os
@@ -162,7 +162,7 @@ Baixar não gasta crédito, então usa API quando possível (rota A, via
 Use a skill heygen-download-nei para o assunto "<slug>"
 ```
 
-### Fase 3 — Reel (`arckheclub-reel`)
+### Fase 3 — Reel (`ARCKHÉ AI-reel`)
 
 Enfileira cada avatar no `mkivideos`, em **modo "capa de impacto"**: topo com
 headline-choque (o gatilho do público) + imagem trocando, meio com o avatar,
@@ -170,7 +170,7 @@ base com o explicativo, legenda palavra-a-palavra e CTA fixo. Destino:
 `yt-pub-lives<N>/imports/videos` do público.
 
 ```
-Use a skill arckheclub-reel para o assunto "<slug>"
+Use a skill ARCKHÉ AI-reel para o assunto "<slug>"
 ```
 
 Sintaxe direta na fila (o que o bot faz por trás):
@@ -203,7 +203,7 @@ pasta de import, publica no YouTube e o bot avisa no Telegram quando termina.
 
 Gatilho/promessa de cada público (usado como gancho da fase 1 e headline da
 capa de impacto na fase 3) está na tabela completa da skill
-`arckheclub-textos`.
+`ARCKHÉ AI-textos`.
 
 ## Estrutura de pastas
 

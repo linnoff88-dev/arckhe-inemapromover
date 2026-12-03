@@ -1,9 +1,9 @@
 ---
-name: ARCKHÉclub-textos
-description: Fase 1 do pipeline ARCKHÉclubpromover — a partir de um ASSUNTO, gera os textos falados (roteiros de short ~35-40s) personalizados por PÚBLICO, 3 versões (ângulos/ganchos) por público, prontos para o HeyGen (fase 2, heygen-avatar-nei-III). Use SEMPRE que o usuário passar um assunto e pedir "gera os textos", "texto para os públicos", "fase 1", "roteiros do assunto X", ou disser "/ARCKHÉclub-textos <assunto>". Saída em textos/<slug-do-assunto>/<publico>.md com seções FALA / SOBREPOSIÇÕES / ESTRUTURA.
+name: ARCKHÉ AI-textos
+description: Fase 1 do pipeline ARCKHÉclubpromover — a partir de um ASSUNTO, gera os textos falados (roteiros de short ~35-40s) personalizados por PÚBLICO, 3 versões (ângulos/ganchos) por público, prontos para o HeyGen (fase 2, heygen-avatar-nei-III). Use SEMPRE que o usuário passar um assunto e pedir "gera os textos", "texto para os públicos", "fase 1", "roteiros do assunto X", ou disser "/ARCKHÉ AI-textos <assunto>". Saída em textos/<slug-do-assunto>/<publico>.md com seções FALA / SOBREPOSIÇÕES / ESTRUTURA.
 ---
 
-# ARCKHÉclub-textos — Fase 1: texto por público
+# ARCKHÉ AI-textos — Fase 1: texto por público
 
 Gera roteiros falados de vídeo curto (TikTok/Reels/Shorts, ~35-40s) sobre um assunto,
 personalizados para cada público do ARCKHÉ AI. O conteúdo é o mesmo; **o gancho, a

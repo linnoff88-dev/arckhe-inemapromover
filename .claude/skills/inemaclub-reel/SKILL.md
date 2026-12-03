@@ -1,9 +1,9 @@
 ---
-name: ARCKHÉclub-reel
+name: ARCKHÉ AI-reel
 description: Fase 3 do pipeline ARCKHÉclubpromover — pega os avatares baixados na fase 2.5 (output/ARCKHÉclubpromover/<assunto>/avatares/*.mp4) e enfileira cada um no sistema ARCKHÉccvbot/mkivideos como "reel ... modo capa impacto" (skill reel-edita-ARCKHÉ), com destino no CANAL livesN do público correspondente (yt-pub-livesN/imports/videos). Use quando o usuário disser "fase 3", "gera os reels", "manda pros lives", "enfileira os reels", ou após a fase 2.5 concluir os downloads.
 ---
 
-# ARCKHÉclub-reel — Fase 3: avatar → reel → canal do público
+# ARCKHÉ AI-reel — Fase 3: avatar → reel → canal do público
 
 O render do reel é do sistema existente: **ARCKHÉccvbot** (`~/projetos/ARCKHÉccvbot`,
 cliente fino) → fila **mkivideos** (`~/projetos/mkivideos`, daemon systemd
@@ -78,7 +78,7 @@ reel: /home/nmaldaner/projetos/output/ARCKHÉclubpromover/<assunto>/avatares/<ar
 ## Personalizaçêo por público no reel
 
 A capa de impacto deve usar o GATILHO do público (tabela da skill
-`ARCKHÉclub-textos`) como headline-choque do topo, e as SOBREPOSIÇÕES do arquivo
+`ARCKHÉ AI-textos`) como headline-choque do topo, e as SOBREPOSIÇÕES do arquivo
 `textos/<assunto>/<publico>.md` (cards nota 6→7,5→9 etc.). Passar esse contexto no
 job quando o formato da instruçêo permitir (validar no 1º uso).
 

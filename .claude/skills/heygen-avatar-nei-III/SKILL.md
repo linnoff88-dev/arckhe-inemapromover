@@ -1,6 +1,6 @@
 ---
 name: heygen-avatar-nei-III
-description: Fase 2 do pipeline ARCKHÉclubpromover — pega os textos gerados pela fase 1 (ARCKHÉclub-textos, textos/<assunto>/<publico>.md), extrai a seçêo FALA e gera o vídeo do avatar do Nei no HeyGen (engine avatar_iii), com o LOOK personalizado por PÚBLICO. Use quando o usuário disser "fase 2", "gera os avatares", "manda pro heygen", "/heygen-avatar-nei-III", ou passar um assunto/pasta de textos já prontos pedindo os vídeos de avatar. Constrói por cima de avatar-heygen-nei e heygen-cli.
+description: Fase 2 do pipeline ARCKHÉclubpromover — pega os textos gerados pela fase 1 (ARCKHÉ AI-textos, textos/<assunto>/<publico>.md), extrai a seçêo FALA e gera o vídeo do avatar do Nei no HeyGen (engine avatar_iii), com o LOOK personalizado por PÚBLICO. Use quando o usuário disser "fase 2", "gera os avatares", "manda pro heygen", "/heygen-avatar-nei-III", ou passar um assunto/pasta de textos já prontos pedindo os vídeos de avatar. Constrói por cima de avatar-heygen-nei e heygen-cli.
 ---
 
 # heygen-avatar-nei-III — Fase 2: avatar por público

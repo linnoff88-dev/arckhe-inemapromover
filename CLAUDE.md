@@ -17,17 +17,17 @@ de runtime (IDs de chat, jobs em andamento); o rastro fica nos `renders.md`.
 
 | Fase | Skill | O que faz |
 |---|---|---|
-| 1 | `ARCKHÉclub-textos` | assunto → 3 versões de roteiro falado (~35-40s) por público, em `textos/<assunto>/<publico>.md` (seções FALA / SOBREPOSIÇÕES) |
+| 1 | `ARCKHÉ AI-textos` | assunto → 3 versões de roteiro falado (~35-40s) por público, em `textos/<assunto>/<publico>.md` (seções FALA / SOBREPOSIÇÕES) |
 | 2 | `heygen-avatar-nei-III` | FALA → vídeo avatar no HeyGen, **sempre rota navegador** (Avatar III ilimitado; CLI só emergência). Look ÚNICO por ora ("Nei Maldaner"/"ARCKHÉ TIME"); look por público é evoluçêo futura. Título `<assunto>-<publico>-v<versêo>`, 16:9 1080p |
 | 2.5 | `heygen-download-nei` | baixa os renders (rota A: URL via MCP/`video.list` + `deliver.mjs --no-send`, sem custo; rota B: navegador) para `output/<assunto>/avatares/` |
-| 3 | `ARCKHÉclub-reel` | enfileira cada avatar no **ARCKHÉccvbot/mkivideos** (`reel: <path> \| lives<N> \| capa impacto`, skill reel-edita-ARCKHÉ) no lives do público |
+| 3 | `ARCKHÉ AI-reel` | enfileira cada avatar no **ARCKHÉccvbot/mkivideos** (`reel: <path> \| lives<N> \| capa impacto`, skill reel-edita-ARCKHÉ) no lives do público |
 | 4 | (automática) | o pipeline yt-pub-livesx de cada lives publica no canal YouTube; bot avisa no Telegram |
 
 ## Públicos e canais (lives21–31)
 
 pessoa-comum=21 · jovens=22 · profissionais=23 · mulheres=24 · empreendedores=25 ·
 tecnicos=26 · 40mais=27 · 60mais=28 · educadores=29 · criadores=30 · recolocacao=31.
-Gatilhos/promessas de cada público: tabela na skill `ARCKHÉclub-textos`.
+Gatilhos/promessas de cada público: tabela na skill `ARCKHÉ AI-textos`.
 
 As pastas `~/projetos/yt-pub-lives21..31` serêo criadas pelo usuário (padrêo
 yt-pub-livesx). Se faltar na hora de enfileirar: criar o mínimo

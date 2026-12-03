@@ -153,10 +153,10 @@
     <span>4. Publicaçêo no canal</span>
   </div>
   <div class="grid g3" style="margin-top:28px">
-    <div class="card"><h3>1 · ARCKHÉclub-textos</h3><p>Assunto → 3 versões de roteiro falado (~35-40s) por público, com seções FALA e SOBREPOSIÇÕES.</p></div>
+    <div class="card"><h3>1 · ARCKHÉ AI-textos</h3><p>Assunto → 3 versões de roteiro falado (~35-40s) por público, com seções FALA e SOBREPOSIÇÕES.</p></div>
     <div class="card"><h3>2 · heygen-avatar-nei-III</h3><p>FALA → vídeo de avatar no HeyGen, sempre via navegador (Avatar III, ilimitado). Título padronizado, 16:9 1080p.</p></div>
     <div class="card"><h3>2.5 · heygen-download-nei</h3><p>Baixa os renders (via API quando possível, sem custo) para a pasta de output do assunto.</p></div>
-    <div class="card"><h3>3 · ARCKHÉclub-reel</h3><p>Enfileira cada avatar no bot de ediçêo (mkivideos) em modo "capa impacto", no lives do público certo.</p></div>
+    <div class="card"><h3>3 · ARCKHÉ AI-reel</h3><p>Enfileira cada avatar no bot de ediçêo (mkivideos) em modo "capa impacto", no lives do público certo.</p></div>
     <div class="card"><h3>4 · automática</h3><p>O pipeline do canal do público publica o reel no YouTube e avisa no Telegram.</p></div>
   </div>
   <h3 style="margin-top:36px;font-family:Sora;font-size:1.05rem">Onde cada arquivo mora</h3>
@@ -218,7 +218,7 @@ ARCKHÉpromover/output/&lt;assunto&gt;/avatares/&lt;titulo&gt;.mp4
   <div class="step"><div class="b">1</div><div>
     <h3>Gerar os textos por público</h3>
     <p>Dá o assunto e pede os roteiros. Sai em <code>textos/&lt;assunto&gt;/&lt;publico&gt;.md</code>, um arquivo por público, 3 versões cada.</p>
-<pre><span class="k">/ARCKHÉclub-textos</span> "assunto da campanha"  <span class="c"># gera textos/&lt;slug&gt;/*.md</span></pre>
+<pre><span class="k">/ARCKHÉ AI-textos</span> "assunto da campanha"  <span class="c"># gera textos/&lt;slug&gt;/*.md</span></pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
@@ -236,7 +236,7 @@ ARCKHÉpromover/output/&lt;assunto&gt;/avatares/&lt;titulo&gt;.mp4
   <div class="step"><div class="b">4</div><div>
     <h3>Montar e enfileirar os reels</h3>
     <p>Cada avatar vira um reel 9:16 empilhado (capa de impacto + avatar + explicativo) e entra na fila do lives do público certo.</p>
-<pre><span class="k">Use a skill ARCKHÉclub-reel</span> para o assunto "&lt;slug&gt;"  <span class="c"># enfileira no mkivideos</span></pre>
+<pre><span class="k">Use a skill ARCKHÉ AI-reel</span> para o assunto "&lt;slug&gt;"  <span class="c"># enfileira no mkivideos</span></pre>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
