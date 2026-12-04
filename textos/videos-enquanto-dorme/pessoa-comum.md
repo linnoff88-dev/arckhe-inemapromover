@@ -3,11 +3,11 @@
 Assunto: avatar digital com seu rosto e voz transformando roteiros em vídeos (conteúdo em escala).
 Público: pessoa comum / leigo · 3 versões · ~35-40s cada.
 
-## Versêo 1 — O vídeo que se gravou sozinho
+## Versão 1 — O vídeo que se gravou sozinho
 
 ### FALA (texto para o HeyGen — falar exatamente isto)
 
-Esse vídeo que você está assistindo agora? Eu nêo gravei ele. Eu estava dormindo.
+Esse vídeo que você está assistindo agora? Eu não gravei ele. Eu estava dormindo.
 
 Quem gravou foi o meu avatar digital: uma cópia minha, com meu rosto e minha voz, que transforma qualquer texto em vídeo pronto.
 
@@ -26,7 +26,7 @@ O passo a passo pra criar o seu avatar, de graça, está no ARCKHÉ AI.
 - Ao dizer "escala": palavra **ESCALA** grande na tela
 - Final: CTA fixo "Saiba mais no ARCKHÉ AI"
 
-## Versêo 2 — Você repete o mesmo esforço todo dia
+## Versão 2 — Você repete o mesmo esforço todo dia
 
 ### FALA (texto para o HeyGen — falar exatamente isto)
 
@@ -49,13 +49,13 @@ A trilha gratuita pra montar o seu avatar está no ARCKHÉ AI.
 - Palavra-chave âmbar: **AVATAR**
 - Final: CTA fixo "Saiba mais no ARCKHÉ AI"
 
-## Versêo 3 — A fábrica que trabalha de madrugada
+## Versão 3 — A fábrica que trabalha de madrugada
 
 ### FALA (texto para o HeyGen — falar exatamente isto)
 
 Existe gente publicando vídeo às três da manhê... dormindo.
 
-Nêo é mágica. É um avatar digital: uma versêo sua, criada por IA, com seu rosto e sua voz.
+Não é mágica. É um avatar digital: uma versão sua, criada por IA, com seu rosto e sua voz.
 
 Você monta ele uma vez. Depois, é como ter um funcionário que nunca cansa: você deixa os textos prontos, e ele grava um vídeo atrás do outro, do seu jeito de falar.
 
@@ -74,6 +74,6 @@ O guia gratuito do avatar digital está no ARCKHÉ AI.
 
 ## ESTRUTURA
 
-Fórmula: dor → possibilidade → demonstraçêo → trilha gratuita (CTA ARCKHÉ AI).
-Falada: identificaçêo → promessa → mecânica em 3 passos → prova → caso de uso do público → nome da técnica → CTA.
-Gatilho pessoa-comum: "dá pra fazer muito melhor com truques simples" — sem jargêo (nada de "workflow/agente/render"); artefato nomeado no CTA (passo a passo / trilha / guia do avatar, gratuito).
+Fórmula: dor → possibilidade → demonstração → trilha gratuita (CTA ARCKHÉ AI).
+Falada: identificação → promessa → mecânica em 3 passos → prova → caso de uso do público → nome da técnica → CTA.
+Gatilho pessoa-comum: "dá pra fazer muito melhor com truques simples" — sem jargão (nada de "workflow/agente/render"); artefato nomeado no CTA (passo a passo / trilha / guia do avatar, gratuito).

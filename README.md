@@ -1,4 +1,4 @@
-[![arckhe-inemapromover — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inemapromover/guia/index.html)
+[![arckhe-promover — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-promover/guia/index.html)
 
 # arckhepromover
 
@@ -176,7 +176,7 @@ Use a skill ARCKHÉ AI-reel para o assunto "<slug>"
 Sintaxe direta na fila (o que o bot faz por trás):
 ```bash
 cd ~/projetos/mkivideos && node dist/cli.js add reel \
-  "<path-do-avatar>.mp4 | capa impacto | headline-gancho: <GATILHO> | palavra-chave âmbar: <X> | CTA fixo: Saiba mais no https://linnoff88-dev.github.io/arckhe-inemapromover" \
+  "<path-do-avatar>.mp4 | capa impacto | headline-gancho: <GATILHO> | palavra-chave âmbar: <X> | CTA fixo: Saiba mais no https://linnoff88-dev.github.io/arckhe-promover" \
   --pasta ~/projetos/yt-pub-lives<N>/imports/videos
 ```
 
@@ -259,8 +259,8 @@ renderizam:
 > sequência (jobs #120–124) depois de um restart manual via `nohup` — corrigido
 > voltando ao restart via systemd; os 5 arquivos foram recuperados e copiados na mão
 > (estavam intactos, só não tinham sido entregues). Detalhes técnicos completos nos
-> READMEs de [`mkivideos`](https://github.com/linnoff88-dev/mkivideos#readme) e
-> [`arckheccvbot`](https://github.com/linnoff88-dev/arckheccvbot#readme) (seção 7.1).
+> READMEs de [`mkivideos`](https://github.com/linnoff88-dev/arckhe-mkivideos/#readme) e
+> [`arckheccvbot`](https://github.com/linnoff88-dev/arckhe-promover/#readme) (seção 7.1).
 
 ## Dicas e pontos de atenção
 
