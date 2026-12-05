@@ -61,10 +61,10 @@ Lista parcial (os itens mais representativos por tema; o catálogo completo tem 
 ## Vídeo (13 cursos)
 - 🎬 AI Filmmaking — Parte 1
 - 🎬 claude-video — /watch: input de vídeo multi-host (Claude Code, Codex, +50)
-- 🎬 Formação CARCKHÉ com IA
+- 🎬 Formação Cinema com IA
 - 🎭 ARCKHÉref — Foto vira história em quadrinhos
 - 🪄 PixFlow — Imagens estáticas viram filme
-- 🎬 Prompt Director - Imagens e CARCKHÉ com IA
+- 🎬 Prompt Director - Imagens e Cinema com IA
 - 🎬 Recursos de Vídeo — Catálogo do Ecossistema ARCKHÉ
 - 🎬 Remotion - Vídeo Programático com React
 - 🖱️ video-demonstrativo — Walkthrough narrado do seu app
