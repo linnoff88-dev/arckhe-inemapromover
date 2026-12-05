@@ -1,6 +1,6 @@
 ---
 name: ARCKHÉ AI-reel
-description: Fase 3 do pipeline ARCKHÉclubpromover — pega os avatares baixados na fase 2.5 (output/ARCKHÉclubpromover/<assunto>/avatares/*.mp4) e enfileira cada um no sistema ARCKHÉccvbot/mkivideos como "reel ... modo capa impacto" (skill reel-edita-ARCKHÉ), com destino no CANAL livesN do público correspondente (yt-pub-livesN/imports/videos). Use quando o usuário disser "fase 3", "gera os reels", "manda pros lives", "enfileira os reels", ou após a fase 2.5 concluir os downloads.
+description: Fase 3 do pipeline ARCKHÉbrandlinksmover — pega os avatares baixados na fase 2.5 (output/ARCKHÉbrandlinksmover/<assunto>/avatares/*.mp4) e enfileira cada um no sistema ARCKHÉccvbot/mkivideos como "reel ... modo capa impacto" (skill reel-edita-ARCKHÉ), com destino no CANAL livesN do público correspondente (yt-pub-livesN/imports/videos). Use quando o usuário disser "fase 3", "gera os reels", "manda pros lives", "enfileira os reels", ou após a fase 2.5 concluir os downloads.
 ---
 
 # ARCKHÉ AI-reel — Fase 3: avatar → reel → canal do público
@@ -45,7 +45,7 @@ seguir; a config do pipeline daquele lives continua pendente com o usuário.
 
 ## Entrada
 
-`~/projetos/ARCKHÉclubpromover/output/<assunto>/avatares/<assunto>-<publico>-v<versão>.mp4`
+`~/projetos/ARCKHÉbrandlinksmover/output/<assunto>/avatares/<assunto>-<publico>-v<versão>.mp4`
 (da fase 2.5; o público vem do nome do arquivo). Cruzar com `textos/<assunto>/renders.md`.
 
 ## Enfileirar
@@ -53,7 +53,7 @@ seguir; a config do pipeline daquele lives continua pendente com o usuário.
 Instrução no formato do bot, uma por vídeo:
 
 ```
-reel: /home/nmaldaner/projetos/output/ARCKHÉclubpromover/<assunto>/avatares/<arquivo>.mp4 | lives<N> | capa impacto
+reel: /home/nmaldaner/projetos/output/ARCKHÉbrandlinksmover/<assunto>/avatares/<arquivo>.mp4 | lives<N> | capa impacto
 ```
 
 - **Via Telegram** (preferido quando o usuário estiver operando): ele manda a linha

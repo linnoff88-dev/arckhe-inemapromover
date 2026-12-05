@@ -1,6 +1,6 @@
 ---
 name: ARCKHÉ AI-textos
-description: Fase 1 do pipeline ARCKHÉclubpromover — a partir de um ASSUNTO, gera os textos falados (roteiros de short ~35-40s) personalizados por PÚBLICO, 3 versões (ângulos/ganchos) por público, prontos para o HeyGen (fase 2, heygen-avatar-nei-III). Use SEMPRE que o usuário passar um assunto e pedir "gera os textos", "texto para os públicos", "fase 1", "roteiros do assunto X", ou disser "/ARCKHÉ AI-textos <assunto>". Saída em textos/<slug-do-assunto>/<publico>.md com seções FALA / SOBREPOSIÇÕES / ESTRUTURA.
+description: Fase 1 do pipeline ARCKHÉbrandlinksmover — a partir de um ASSUNTO, gera os textos falados (roteiros de short ~35-40s) personalizados por PÚBLICO, 3 versões (ângulos/ganchos) por público, prontos para o HeyGen (fase 2, heygen-avatar-nei-III). Use SEMPRE que o usuário passar um assunto e pedir "gera os textos", "texto para os públicos", "fase 1", "roteiros do assunto X", ou disser "/ARCKHÉ AI-textos <assunto>". Saída em textos/<slug-do-assunto>/<publico>.md com seções FALA / SOBREPOSIÇÕES / ESTRUTURA.
 ---
 
 # ARCKHÉ AI-textos — Fase 1: texto por público
@@ -98,6 +98,6 @@ arquivos gerados e indicar que a fase 2 é o `heygen-avatar-nei-III`.
 ## Não fazer
 
 - Não gerar o vídeo/avatar aqui (isso é fase 2+ do pipeline — ver memória
-  `pipeline-ARCKHÉclubpromover`).
+  `pipeline-ARCKHÉbrandlinksmover`).
 - Não usar AskUserQuestion (regra global). Perguntas em texto livre.
 - Não misturar públicos num mesmo texto.

@@ -1,14 +1,14 @@
 # GOAL — Opção B: fase 2 100% automática via Chromium dedicado (Xvfb)
 
 > Prompt pronto pra colar numa sessão nova do Claude Code (`claude` normal, no
-> diretório `~/projetos/ARCKHÉclubpromover`). Auto-contido: não depende do
+> diretório `~/projetos/ARCKHÉbrandlinksmover`). Auto-contido: não depende do
 > histórico de nenhuma conversa anterior.
 
 ---
 
 ## OBJETIVO
 
-Tornar a fase 2 do pipeline ARCKHÉclubpromover (render de avatares no HeyGen via
+Tornar a fase 2 do pipeline ARCKHÉbrandlinksmover (render de avatares no HeyGen via
 navegador) **100% automática e confiável**, usando um Chromium dedicado num
 display virtual (Opção B), **sem depender de janela em foco no desktop do
 usuário** e **sem gastar créditos de API** (rota navegador/assinatura apenas).
@@ -97,7 +97,7 @@ usuário** e **sem gastar créditos de API** (rota navegador/assinatura apenas).
   Já matamos um run por pular essa checagem.
 - State files (`state/*.json`): renomear com sufixo `.bak-*`, nunca apagar.
 - Git: autor `linnoff88-dev <linnoff88-dev@gmail.com>`; commitar mudanças de skill/doc
-  nos DOIS repos (`ARCKHÉclubpromover` operacional + `ARCKHÉpromover` holder,
+  nos DOIS repos (`ARCKHÉbrandlinksmover` operacional + `ARCKHÉpromover` holder,
   sem IDs); código do bot no `ARCKHÉccvbot`.
 - Perguntas ao usuário só em texto livre (nunca menu interativo), e apenas se
   genuinamente bloqueado.
